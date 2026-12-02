@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#35102f" />
+  <meta name="description" content="A birthday surprise made with love." />
+  <title>Happy Birthday, Simi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient background layers -->
+  <div id="stars"></div>
+  <div id="hearts"></div>
+  <div id="confetti"></div>
+  <div id="fireworks"></div>
+
+  <!-- The card -->
+  <main id="card" role="main">
+    <div class="ribbon" id="ribbon" aria-hidden="true">🎀</div>
+    <p class="eyebrow">A little birthday magic</p>
+    <h1 id="title">For You</h1>
+    <p class="subtitle" id="subtitle">A little something for you</p>
+    <div id="message" aria-live="polite" aria-atomic="true">I made this just for you.<br>Press the button when you're ready. 💌</div>
+    <button id="continueBtn" type="button">Open Card</button>
+    <button id="musicBtn" type="button" aria-label="Toggle music">🔇 Music</button>
+    <p class="secret-hint">Psst... there's a secret name hidden in this card ✨</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
